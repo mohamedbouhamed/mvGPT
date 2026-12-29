@@ -1,3 +1,7 @@
+---
+description: "Eight experts and a router in place of the MLP of a block, written as a loop and as one batched multiply, balanced in three ways and measured against the dense model."
+---
+
 # A mixture of experts
 
 Each block's MLP can be a mixture of experts: several smaller MLPs, the experts, and a router, a linear layer that

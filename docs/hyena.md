@@ -1,3 +1,7 @@
+---
+description: "Long convolutions computed with the FFT between two gates, a hybrid with attention, and our own attention models against it on speed, loss, long context and recall."
+---
+
 # Hyena: a GPT without attention
 
 [Hyena](https://arxiv.org/abs/2302.10866) (Poli, Massaroli et al., 2023) replaces attention in the block with long

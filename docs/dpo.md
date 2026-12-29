@@ -1,3 +1,7 @@
+---
+description: "Pairs of stories by the model, scored by the words they use, and direct preference optimization, with what it gains and what it costs."
+---
+
 # Preferences, with DPO
 
 Supervised fine-tuning shows the model the answers we want. Preference optimisation shows it two

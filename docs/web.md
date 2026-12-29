@@ -1,3 +1,7 @@
+---
+description: "FineWeb-Edu with its own merges, a night on one rented GPU with gradient accumulation and resuming, and the model on HellaSwag beside GPT-2 small."
+---
+
 # Pretraining on the web
 
 The models so far learned from TinyStories, short stories written with the words a three-year-old

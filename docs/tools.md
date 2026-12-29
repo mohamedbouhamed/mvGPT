@@ -1,3 +1,7 @@
+---
+description: "Calls as plain text, a calculator that takes arithmetic alone, generated questions, and fine-tuning with the results masked out, measured with the calculator on and off."
+---
+
 # Tool use: a calculator
 
 The model [pretrained on the web](web.md) writes fluent text but can't do arithmetic: with three

@@ -1,3 +1,7 @@
+---
+description: "The episodes that step off the pipeline to look at one thing, with the folders that hold their code."
+---
+
 # Side quests
 
 Most episodes add to one pipeline. Its model, tokenizers, data and sampling are the package in `mvgpt/`, and its

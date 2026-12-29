@@ -1,3 +1,7 @@
+---
+description: "Instructions and stories, a loss on the story alone, and how well the model follows instructions before and after."
+---
+
 # Supervised fine-tuning
 
 A pretrained model continues text. Give it an instruction and it carries on writing whatever looks

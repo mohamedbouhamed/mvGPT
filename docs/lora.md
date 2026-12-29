@@ -1,3 +1,7 @@
+---
+description: "Fine-tuning a low-rank update beside frozen weights, with what it saves and what it learns compared with full fine-tuning."
+---
+
 # LoRA
 
 Fine-tuning changes every weight of the model, so each fine-tuned version is a full copy of it, and

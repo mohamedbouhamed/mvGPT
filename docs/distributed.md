@@ -1,3 +1,7 @@
+---
+description: "Data parallelism with torchrun and DDP, a model the shape of GPT-2 small on four rented GPUs, and how its speed grows with the GPUs and the batch."
+---
+
 # Training on several GPUs
 
 Every model so far trained for ten minutes on a laptop. `train/pretrain_ddp.py` trains one about six times

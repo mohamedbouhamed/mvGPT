@@ -1,3 +1,7 @@
+---
+description: "A TopK autoencoder trained on the web model after block 6, what it costs the model, its features for cities, carbon and the moon, and steering with them."
+---
+
 # Features, with a sparse autoencoder
 
 A sparse autoencoder (SAE) writes each token's residual stream at one point in the model as a sum of a few

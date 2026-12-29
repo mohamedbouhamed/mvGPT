@@ -1,3 +1,7 @@
+---
+description: "The memory, time, threads and long chunks of the C++ tokenizer measured on web pages, then fixed with an LRU cache, bytes to NumPy, the GIL let go and a heap, with a data race found on the way."
+---
+
 # The tokenizer, measured and fixed
 
 [Episode 11](bpe.md)'s C++ BPE tokenizer, as [episode 19](web.md) runs it over FineWeb-Edu, measured with

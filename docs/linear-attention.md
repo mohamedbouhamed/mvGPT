@@ -1,3 +1,7 @@
+---
+description: "Attention with its exponential swapped for a feature map, which regroups the sums into a state of fixed size, written as a table, as an RNN and in chunks, with six small models raced on a Mac."
+---
+
 # Linear attention, a GPT that writes as an RNN
 
 [Linear attention](https://arxiv.org/abs/2006.16236) (Katharopoulos, Vyas, Pappas and Fleuret, 2020, "Transformers are

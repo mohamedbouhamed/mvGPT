@@ -1,3 +1,7 @@
+---
+description: "The model in Apple's array library with the weights from PyTorch, a race at writing and training on a Mac, and a run trained in MLX and brought back to PyTorch."
+---
+
 # Our GPT in MLX
 
 [MLX](https://ml-explore.github.io/mlx/) is Apple's array library for its own chips, from Apple's machine learning

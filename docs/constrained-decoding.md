@@ -1,3 +1,7 @@
+---
+description: "The names in a query kept to a list by a mask on the logits, with two tries walked a byte at a time, and both ways of choosing the list measured."
+---
+
 # Constrained decoding
 
 [The agent's graph role](graph-agent.md) copies names from its task into a Cypher query, and some

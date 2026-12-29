@@ -1,3 +1,7 @@
+---
+description: "Following the runs in TensorBoard, and reading their logs in Python to plot them with matplotlib."
+---
+
 # Watching training
 
 `train/pretrain.py` and `train/sft.py` log each run to [TensorBoard](https://www.tensorflow.org/tensorboard),

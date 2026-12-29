@@ -1,3 +1,7 @@
+---
+description: "AdamW from scratch, then a fair race against Lion, Sophia and Muon on the stories model, with a sweep of the learning rate for each one, several seeds, and their time and memory."
+---
+
 # Optimizers
 
 All of mvGPT's training scripts use PyTorch's AdamW. This page writes AdamW from scratch, then races it

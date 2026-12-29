@@ -1,3 +1,7 @@
+---
+description: "Pretraining stopped in Python's debugger, where a training step is checked by hand from the batch and the loss to the clip, AdamW and autograd, with the aliases in .pdbrc and the traps of pdb at a training loop."
+---
+
 # Checking training with pdb
 
 [pdb](https://docs.python.org/3/library/pdb.html) is the debugger that comes with Python. `python -m pdb` runs a

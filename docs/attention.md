@@ -1,3 +1,7 @@
+---
+description: "Attention written out to keep its weights, the logit lens, a page to look at the 144 heads with, and heads turned off to test what they do."
+---
+
 # Inside the model
 
 The [agent's graph role](graph-agent.md) copies a name from its task into a Cypher query, and

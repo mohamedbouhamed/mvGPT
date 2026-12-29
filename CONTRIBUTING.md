@@ -76,7 +76,7 @@ its cache, and skip what your machine can't run.
   hardware and the same run without the change.
 - `mvgpt/model.py` stays plain PyTorch that a newcomer can follow, even where a cleverer version would be
   shorter.
-- The table of notebooks in the README and the page `docs/episodes.md` are written by a script of mine.
+- The table of notebooks in the README and the page `docs/notebooks.md` are written by a script of mine.
   Open an issue for a mistake in those.
 - The tags of an episode stay as they were in its video, while your change goes on `main` after them.
 - The code is under the [MIT license](LICENSE), and your contribution goes out under it too.

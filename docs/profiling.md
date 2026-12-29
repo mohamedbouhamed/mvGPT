@@ -1,3 +1,7 @@
+---
+description: "The model as a graph in Model Explorer, the PyTorch profiler on the CPU and the GPU, and decisions in the code that were measured with them."
+---
+
 # Profiling
 
 Before deciding how to make the model faster, it's worth measuring where its time goes, as the

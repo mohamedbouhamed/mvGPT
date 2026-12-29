@@ -1,3 +1,7 @@
+---
+description: "The model behind a completions API in the style of OpenAI, with the waiting requests written together as a batch, measured under a crowd of players, in Docker, and beside vLLM."
+---
+
 # Serving many at once
 
 The [Gradio app](deploy.md) writes one story at a time, which is fine for a visitor trying the model.
@@ -66,6 +70,8 @@ requests from the queue, writes them, and sets their events, and each connection
 sends its answer. The model never runs on two threads at once, and the connections never wait on
 each other's sockets. The server lets 128 connections wait to be accepted: with the default, 5, a
 crowd arriving at once gets some of its connections reset.
+
+<!-- diagram: serving -->
 
 ## Measured: one at a time
 
