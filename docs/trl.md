@@ -1,3 +1,7 @@
+---
+description: "Our model saved as a GPT-2 for the GRPO trainer of TRL, with our settings in its config and its defaults, measured beside our own GRPO."
+---
+
 # GRPO, with Hugging Face's TRL
 
 [GRPO](grpo.md) was written by hand in `train/grpo.py`. [TRL](https://huggingface.co/docs/trl), Hugging

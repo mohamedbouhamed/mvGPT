@@ -1,3 +1,7 @@
+---
+description: "The tokenizer, the data, next-token prediction and the training loop, then sampling and how a model is measured."
+---
+
 # Pretraining
 
 Pretraining teaches the model to predict the next token of a story. Nothing tells it what a sentence
@@ -5,16 +9,7 @@ or a character is: it sees windows of 256 tokens from TinyStories, and at each p
 on how much probability it gave to the token that actually came next. Ten minutes of that on a
 laptop takes it from random tokens to short stories that mostly hold together.
 
-```mermaid
-flowchart LR
-    DL["mvgpt/data.py<br/>download, vocabulary, token ids"] --> BIN["train.bin, valid.bin<br/>uint16 token ids"]
-    BIN --> B["get_batch<br/>48 windows of 256"]
-    B --> M["GPT forward<br/>logits, loss"]
-    M --> BW["backward<br/>clip at 1"]
-    BW --> OPT["AdamW step<br/>warmup, then cosine"]
-    OPT --> B
-    M -. every 250 steps .-> EV["estimate_loss, a sample,<br/>a checkpoint"]
-```
+<!-- diagram: training -->
 
 ## The tokenizer
 

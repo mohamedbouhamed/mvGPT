@@ -1,3 +1,7 @@
+---
+description: "The rotary embeddings of the web model stretched to four times its window in four ways, measured by position and with a pass key, then fifteen minutes of fine-tuning."
+---
+
 # A longer context
 
 The [web model](web.md) was pretrained on windows of 1,024 tokens. With

@@ -1,3 +1,7 @@
+---
+description: "The mammals and birds on Wikidata in the database built in the smollerGraph series, asked in Cypher, with the queries measured with the graph on and off."
+---
+
 # A graph database: smollerGraph
 
 The [agent](agent.md) calls a calculator and reads files, but the facts it knows are the ones

@@ -1,3 +1,7 @@
+---
+description: "The model on the Hugging Face Hub as a GPT-2 with a version per episode, a Gradio app in Docker on a server, and the model in the browser with Transformers.js."
+---
+
 # Sharing and serving the model
 
 A checkpoint in `checkpoints/` runs with this repo's code and nothing else. To let anyone use the
@@ -125,5 +129,5 @@ anything that serves the page will do.
 python -m http.server -d web 8000    # http://localhost:8000
 ```
 
-The series' website has a chat with the model built this way, which downloads it when you ask for a
-story.
+[Try it](try.md) is a chat built this way, with the fine-tuned model and the bigger pretrained one, which downloads the
+model when you ask for a story.

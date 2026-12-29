@@ -1,3 +1,7 @@
+---
+description: "The same transformer, attending both ways, trained to fill in hidden tokens and writing a story by unhiding it, compared with next-token prediction and LLaDA."
+---
+
 # Text diffusion
 
 Every model so far writes a token at a time, left to right: next-token prediction, an

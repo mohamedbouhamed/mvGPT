@@ -1,3 +1,7 @@
+---
+description: "Query heads that share their keys and values in groups, for a smaller KV cache and smaller projections, checked against multi-head attention."
+---
+
 # Grouped-query attention
 
 The [KV cache](kv-cache.md) keeps, for each token written so far, a key and a value in each head of
@@ -30,17 +34,10 @@ $$
 $$
 
 As each head keeps its own queries, it scores the shared keys in its own way, and takes its own mix
-of the shared values. With mvGPT's 6 heads and 2 key and value heads, groups of 3:
+of the shared values. The diagram has mvGPT's 6 query heads with 6, 2 and 1 key and value heads, where 2 of them make
+groups of 3.
 
-```mermaid
-flowchart LR
-  q0[query 0] --> kv0[key, value 0]
-  q1[query 1] --> kv0
-  q2[query 2] --> kv0
-  q3[query 3] --> kv1[key, value 1]
-  q4[query 4] --> kv1
-  q5[query 5] --> kv1
-```
+<!-- diagram: heads -->
 
 [Llama 2](https://arxiv.org/abs/2307.09288) uses GQA in its 34B and 70B models. Its appendix compares
 the three at 30B parameters, with the feed-forward layers widened to keep the parameter count: GQA

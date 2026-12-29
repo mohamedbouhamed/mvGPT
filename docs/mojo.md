@@ -1,3 +1,7 @@
+---
+description: "The path a token takes through the model as Mojo GPU kernels called from Python, three versions raced against PyTorch and MLX on a Mac, and what a kernel launch costs."
+---
+
 # Our GPT's kernels in Mojo
 
 [Mojo](https://mojolang.org/) is Modular's language: it reads a lot like Python, it's compiled, with types, and it

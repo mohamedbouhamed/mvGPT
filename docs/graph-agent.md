@@ -1,3 +1,7 @@
+---
+description: "The graph as a fourth role of the agent, tasks that combine facts from it with the calculator, and what the new role cost the old ones."
+---
+
 # The agent asks the graph
 
 The [agent](agent.md) hands work to subagents: math, with the calculator, and files, in a sandbox.

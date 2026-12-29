@@ -1,3 +1,7 @@
+---
+description: "The model writes, a reward scores the story, and the clipped objective of PPO improves it with a critic and a KL penalty, compared with DPO."
+---
+
 # Reinforcement learning, with PPO
 
 DPO learns from pairs of stories written ahead of time. Reinforcement learning has the model write

@@ -12,8 +12,8 @@ laptop.
   <a href="CONTRIBUTING.md">Contribute</a> ·
   <a href="https://huggingface.co/nenuadrian/mvGPT">The model on the Hub</a> ·
   <a href="https://www.youtube.com/playlist?list=PLR-9Y4UPbi8n5DURn9WMeMu3V_EJ7GD-A">Watch the series</a> ·
-  <a href="https://mvgpt.nenuadrian.com">Website</a> ·
-  <a href="https://nenuadrian.github.io/mvGPT/">Documentation</a>
+  <a href="https://mvgpt.nenuadrian.com/try/">Talk to it in your browser</a> ·
+  <a href="https://mvgpt.nenuadrian.com/getting-started/">Documentation</a>
 </p>
 
 <div align="center">
@@ -21,7 +21,7 @@ laptop.
   <a href="https://discord.gg/VYERpfXXru"><img src="https://img.shields.io/badge/Discord-join%20the%20chat-5865F2?logo=discord&amp;logoColor=white" alt="Join the chat on Discord"></a>
   <a href="https://huggingface.co/nenuadrian/mvGPT"><img src="https://img.shields.io/badge/Hugging%20Face-trained%20models-FFD21E?logo=huggingface&amp;logoColor=black" alt="The trained models on Hugging Face"></a>
   <a href="https://github.com/nenuadrian/mvGPT/actions/workflows/tests.yml"><img src="https://github.com/nenuadrian/mvGPT/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <a href="https://github.com/nenuadrian/mvGPT/actions/workflows/docs.yml"><img src="https://github.com/nenuadrian/mvGPT/actions/workflows/docs.yml/badge.svg" alt="Docs"></a>
+  <a href="https://github.com/nenuadrian/mvGPT/actions/workflows/website.yml"><img src="https://github.com/nenuadrian/mvGPT/actions/workflows/website.yml/badge.svg" alt="Website"></a>
 </div>
 
 <!-- notebooks -->
@@ -133,8 +133,8 @@ python train/pretrain.py --steps 3000 --web --rope --block 1024 --batch 16 --lin
 ```
 
 Two container images on GitHub's registry run the model without Python or a clone of the repository. One is the web app
-([docs](https://nenuadrian.github.io/mvGPT/deploy/)), and the other the completions API
-([docs](https://nenuadrian.github.io/mvGPT/serving/)).
+([docs](https://mvgpt.nenuadrian.com/deploy/)), and the other the completions API
+([docs](https://mvgpt.nenuadrian.com/serving/)).
 
 ```bash
 docker run --rm -p 7860:7860 ghcr.io/nenuadrian/mvgpt/app     # write stories, at http://localhost:7860

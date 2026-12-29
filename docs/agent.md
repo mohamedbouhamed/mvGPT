@@ -1,3 +1,7 @@
+---
+description: "One model in three roles, files in a sandbox and subagents in fresh contexts, compared with a single context on a long task, then used in a chat."
+---
+
 # An agent, with subagents
 
 The model [pretrained on the web](web.md) learned to [call a calculator](tools.md). Here it becomes
@@ -28,6 +32,10 @@ numbers stay out of the agent's context. This is what [ReAct](https://arxiv.org/
 calls acting, and what Anthropic's
 [multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system)
 does with subagents, at a far smaller scale.
+
+The first half of that answer goes back and forth as below, and the second does the same with `feb.txt`.
+
+<!-- diagram: agent -->
 
 ## Limits, in the program
 

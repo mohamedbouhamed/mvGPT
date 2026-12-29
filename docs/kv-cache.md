@@ -1,3 +1,7 @@
+---
+description: "Keeping the keys and values of earlier tokens, which lets a new token run through the model on its own, and how much faster it writes on a CPU and a GPU."
+---
+
 # The KV cache
 
 `generate` writes a token at a time. Without a cache, each step runs the whole story so far through

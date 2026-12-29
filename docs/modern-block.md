@@ -1,3 +1,7 @@
+---
+description: "RMSNorm, SwiGLU, QK-norm and a block without biases, as options taken from the papers that introduced them, with the parameters counted and tests against PyTorch."
+---
+
 # A modern transformer block
 
 mvGPT's block follows GPT-2's: a LayerNorm before attention and another before the MLP, GELU in the

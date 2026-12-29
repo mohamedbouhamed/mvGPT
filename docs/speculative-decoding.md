@@ -1,3 +1,7 @@
+---
+description: "What a pass costs by its tokens, the guesses of a draft checked in the pass that writes a token, prompt lookup and a small draft model, timed on the tasks of the agent."
+---
+
 # Speculative decoding
 
 The [agent](graph-agent.md) writes a token per forward pass. At batch 1 on a GPU, a pass costs about

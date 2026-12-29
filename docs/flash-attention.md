@@ -1,3 +1,7 @@
+---
+description: "Attention without its table of scores, in PyTorch on a Mac and then as a Triton kernel on an NVIDIA GPU, forwards and backwards, compared with the one in PyTorch."
+---
+
 # Flash attention
 
 Attention, as the paper writes it, scores every query against every key: for a story of $T$ tokens,

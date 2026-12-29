@@ -1,8 +1,12 @@
-# Episodes
+---
+description: "The Colab notebooks of the episodes in order, with their videos and the pages they added."
+---
 
-The series in order, each episode with its video, the page here that it added, and its notebook, which runs
-the episode's commands on its code, at its `epNNN/end` tag, on a Colab GPU. The episodes that ran on a Mac's
-GPU have no notebook, as Colab has none.
+# Notebooks
+
+The episodes in order, with their videos, the pages here that they added and their notebooks. A notebook runs
+the commands of its episode on a Colab GPU, with the code as it was at the end of the video, which is the
+episode's `epNNN/end` tag. The episodes that ran on the GPU of a Mac are without one, since Colab has no Macs.
 
 | | Episode | Page | Notebook |
 |---|---|---|---|
