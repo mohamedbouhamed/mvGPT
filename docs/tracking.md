@@ -41,3 +41,21 @@ python mvgpt/plot.py runs/sft-20261015-101500  # writes results/sft-20261015-101
 
 Both kinds of loss go on one chart: the training batches are noisy, while the held-out loss is an
 average and changes slowly, and the gap between them shows if the model memorises its training data.
+
+## Comparing training runs
+
+Run `python mvgpt/plot.py runs/*` to write one chart per run under `results/`. The script picks the
+curves from the tags in each log, not the folder name. It names and skips logs with no recognised
+curves. A run doesn't need to have written a text sample yet.
+
+| Run | Tags in the chart |
+| --- | --- |
+| Pretraining | `loss/batch`, `loss/valid`, `lr` |
+| SFT | `loss/batch`, `loss/valid` |
+| DPO | `loss/batch`, `held_out/loss`, `held_out/accuracy`, `held_out/margin`, `held_out/words_used` |
+| PPO | `rollout/reward`, `rollout/kl`, `held_out/words_used` |
+| GRPO | The PPO tags plus `rollout/tied_groups` |
+
+For DPO, accuracy is the share of held-out pairs with a positive preference margin. For PPO and
+GRPO, compare the reward on training rollouts with the share of requested words used in stories
+for held-out prompts. A group of tied rewards gives GRPO no preference between its stories.
