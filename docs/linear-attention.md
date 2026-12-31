@@ -18,7 +18,7 @@ For one head, attention's output for token $t$ is a weighted average of the valu
 of the query against the keys.
 
 $$
-y_t = \frac{\sum_{s \le t} \exp(q_t \cdot k_s / 8)\, v_s}{\sum_{s \le t} \exp(q_t \cdot k_s / 8)}
+y_t = \frac{\sum_{s \le t} \exp(q_t \cdot k_s / \sqrt{d_k})\, v_s}{\sum_{s \le t} \exp(q_t \cdot k_s / \sqrt{d_k})}
 $$
 
 The exponential has to be worked out for all pairs of a query and a key, a table of $T \times T$ scores per head.

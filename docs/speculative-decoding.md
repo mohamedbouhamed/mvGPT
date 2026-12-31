@@ -45,6 +45,15 @@ while it's that token: the first if it's what the model writes after its own, th
 it writes after the first, and so on. The guesses it didn't keep come off the KV cache
 (`KVCache.trim`), and the logits after the last one kept give the next pass its token.
 
+In a formula, $c$ is the text up to the model's own token, $g_1, \dots, g_k$ are the guesses after it and $n$ is the number
+kept.
+
+$$
+n = \max \big\{ m \le k : g_i = \arg\max_x\, p(x \mid c, g_1, \dots, g_{i-1}) \text{ for all } i \le m \big\}
+$$
+
+The pass writes $1 + n$ tokens, its own and the guesses kept.
+
 Two drafts:
 
 - **Lookup** (prompt lookup decoding): the tokens that came after the last time the text's last
@@ -112,5 +121,16 @@ Checking a draft's guesses in one pass is how serving systems such as vLLM speed
 batches, with prompt lookup and small draft models among their drafts. Here decoding is greedy; with
 sampling, the papers keep a guess with a probability from the two models' probabilities, and at the
 first one turned down, draw the model's token from what's left of its distribution, so the text keeps
-the model's distribution. And the draft guesses one line of tokens, where methods such as
+the model's distribution. With $p$ for the model's probabilities and $q$ for the draft's, a guess $g$ is kept with the
+probability $a(g)$, and a token to replace it is drawn from $p'$.
+
+$$
+a(g) = \min\left(1, \frac{p(g)}{q(g)}\right) \qquad p'(x) = \frac{\max(0,\; p(x) - q(x))}{\sum_z \max(0,\; p(z) - q(z))}
+$$
+
+A token $x$ then comes from a kept guess with the probability $q(x)\, a(x) = \min(p(x), q(x))$. A guess is turned down with
+the probability $1 - \sum_z \min(p(z), q(z))$, which equals the denominator of $p'$, and the token drawn after that is $x$
+with $\max(0, p(x) - q(x))$ in total. The two add up to $p(x)$.
+
+The draft here guesses one line of tokens, where methods such as
 Medusa and EAGLE guess a tree of them, with small heads on the model, and check the tree in one pass.

@@ -36,6 +36,38 @@ with a frozen copy as the reference, and repeats:
    $e^{r} - r - 1$ with $r = \log \pi_\text{ref} - \log \pi_\theta$, which is never negative,
    times a weight, in the loss.
 
+### The formulas
+
+The critic $V$ and the rewards $r_t$ of the tokens, which are 0 until the last one, give the errors $\delta_t$ of the
+critic, and their sum from the end of the story backwards is the advantage. There is no discount.
+
+$$
+\delta_t = r_t + V_{t+1} - V_t \qquad \hat A_t = \delta_t + \lambda \hat A_{t+1}
+$$
+
+With $\lambda = 1$ the critic's estimates in between cancel, and for a story with the reward $R$ this is $\hat A_t = R - V_t$.
+The value that the critic learns is then $\hat R_t = \hat A_t + V_t = R$. The advantages are scaled to a mean of 0 and a
+standard deviation of 1 over the rollout before the update.
+
+The update compares the policy $\pi_\theta$ with the one that wrote the stories, for the token $y_t$ after the text
+$y_{<t}$.
+
+$$
+\rho_t = \frac{\pi_\theta(y_t \mid y_{<t})}{\pi_\text{old}(y_t \mid y_{<t})}
+$$
+
+$$
+\mathcal{L}_\text{policy} = -\text{mean}_t \min\big( \rho_t \hat A_t,\; \text{clip}(\rho_t, 0.8, 1.2)\, \hat A_t \big)
+$$
+
+$$
+\mathcal{L} = \mathcal{L}_\text{policy} + 0.5\, \text{mean}_t (V_t - \hat R_t)^2 + \beta\, \text{mean}_t (e^{d_t} - d_t - 1)
+$$
+
+Here $d_t = \log \pi_\text{ref}(y_t \mid y_{<t}) - \log \pi_\theta(y_t \mid y_{<t})$ is the $r$ of the third step, renamed
+since $r_t$ is a reward, and $\beta$ is the KL weight on the command line. The means are over the tokens of the stories,
+without the instructions and the padding.
+
 Putting the KL penalty in the reward instead, as InstructGPT did, made its noise larger than the
 reward's own spread at this scale, and the policy learned little. A critic that shared its gradients
 with the policy's channels collapsed it.

@@ -14,6 +14,7 @@ nav:
   - Guide:
       - Getting started: getting-started.md
       - Architecture: architecture.md
+      - Notation: notation.md
       - Pretraining: pretraining.md
       - Watching training: tracking.md
       - Checking training with pdb: pdb.md
