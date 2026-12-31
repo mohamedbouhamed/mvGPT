@@ -15,7 +15,7 @@ $O(T^2)$. `mvgpt/hyena.py` writes the paper's operator of order 2 as its authors
 For one head, attention is a matrix set by the input, times the values:
 
 $$
-y = A(u)\, v, \qquad A_{ts} = \frac{\exp(q_t \cdot k_s / 8)}{\sum_{r \le t} \exp(q_t \cdot k_r / 8)} \;\; (s \le t)
+y = A(u)\, v, \qquad A_{ts} = \frac{\exp(q_t \cdot k_s / \sqrt{d_k})}{\sum_{r \le t} \exp(q_t \cdot k_r / \sqrt{d_k})} \;\; (s \le t)
 $$
 
 The weight token $t$ puts on token $s$ comes from comparing them, query against key. The paper's operator of order
