@@ -46,4 +46,5 @@ episode's `epNNN/end` tag. The episodes that ran on the GPU of a Mac are without
 | 34 | [Measuring and fixing our C++ BPE tokenizer](https://youtu.be/G525_7elarw) | [The tokenizer, measured and fixed](bpe-measured.md) | [Colab](https://colab.research.google.com/github/nenuadrian/mvGPT/blob/main/notebooks/ep034-tokenizer.ipynb) |
 | 35 | [Our GPT's own GPU kernels in Mojo on a Mac](https://youtu.be/LRUZpmyfrlY) | [Our GPT's kernels in Mojo](mojo.md) | On a Mac |
 | 36 | [Checking a GPT's math from inside the training loop with pdb](https://youtu.be/XzoNFsjZM3Q) | [Checking training with pdb](pdb.md) | [Colab](https://colab.research.google.com/github/nenuadrian/mvGPT/blob/main/notebooks/ep036-pdb.ipynb) |
+| 37 | [Linear attention, a GPT that writes as an RNN](https://youtu.be/fAJqednGyHs) | [Linear attention, a GPT that writes as an RNN](linear-attention.md) | [Colab](https://colab.research.google.com/github/nenuadrian/mvGPT/blob/main/notebooks/ep037-linear-attention.ipynb) |
 | 38 | [Shaders for AI training with Slang](https://youtu.be/vTTx1_4SU30) |  | On a Mac |
